@@ -6114,6 +6114,7 @@ add list=CN address=59.82.0.0/21
 add list=CN address=59.82.0.0/22
 add list=CN address=59.82.100.0/22
 add list=CN address=59.82.100.0/23
+add list=CN address=59.82.101.0/24
 add list=CN address=59.82.102.0/23
 add list=CN address=59.82.104.0/21
 add list=CN address=59.82.104.0/22
