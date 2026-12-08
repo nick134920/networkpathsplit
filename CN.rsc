@@ -6184,6 +6184,9 @@ add list=CN address=61.14.57.0/24
 add list=CN address=61.14.58.0/23
 add list=CN address=61.14.6.88/29
 add list=CN address=61.14.60.0/24
+add list=CN address=61.15.192.0/24
+add list=CN address=61.15.194.0/23
+add list=CN address=61.15.197.0/24
 add list=CN address=61.216.99.204/30
 add list=CN address=61.232.0.0/14
 add list=CN address=61.236.0.0/15
