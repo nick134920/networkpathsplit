@@ -2083,6 +2083,9 @@ add list=CN address=106.11.0.0/16
 add list=CN address=106.11.0.0/19
 add list=CN address=106.11.1.0/24
 add list=CN address=106.11.100.0/22
+add list=CN address=106.11.104.0/21
+add list=CN address=106.11.104.0/22
+add list=CN address=106.11.108.0/22
 add list=CN address=106.11.128.0/20
 add list=CN address=106.11.144.0/20
 add list=CN address=106.11.160.0/20
@@ -4051,6 +4054,7 @@ add list=CN address=203.107.62.0/23
 add list=CN address=203.107.62.0/24
 add list=CN address=203.107.63.0/24
 add list=CN address=203.107.70.0/24
+add list=CN address=203.107.71.0/24
 add list=CN address=203.107.72.0/24
 add list=CN address=203.107.73.0/24
 add list=CN address=203.107.74.0/24
