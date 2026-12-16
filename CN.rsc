@@ -441,6 +441,7 @@ add list=CN address=103.138.248.0/23
 add list=CN address=103.138.80.0/22
 add list=CN address=103.139.0.0/22
 add list=CN address=103.139.130.16/28
+add list=CN address=103.139.130.184/29
 add list=CN address=103.139.130.200/29
 add list=CN address=103.139.130.224/28
 add list=CN address=103.139.131.0/29
@@ -6189,6 +6190,7 @@ add list=CN address=61.14.60.0/24
 add list=CN address=61.15.192.0/24
 add list=CN address=61.15.194.0/23
 add list=CN address=61.15.197.0/24
+add list=CN address=61.18.222.0/23
 add list=CN address=61.216.99.204/30
 add list=CN address=61.232.0.0/14
 add list=CN address=61.236.0.0/15
