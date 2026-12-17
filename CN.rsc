@@ -874,7 +874,6 @@ add list=CN address=103.205.120.0/22
 add list=CN address=103.205.136.0/22
 add list=CN address=103.205.158.128/25
 add list=CN address=103.205.158.64/26
-add list=CN address=103.205.162.0/24
 add list=CN address=103.205.188.0/22
 add list=CN address=103.205.192.0/21
 add list=CN address=103.205.20.0/22
